@@ -12,7 +12,7 @@ func main() {
 	// email := os.Getenv("GARMIN_EMAIL")
 	email := "irving@bennett.com.pa"
 	// password := os.Getenv("GARMIN_PASSWORD")
-	password := "4rJRx3GDJ4Tyj$8s"
+	password := "***removed***"
 	if email == "" || password == "" {
 		fmt.Println("Error: Please set GARMIN_EMAIL and GARMIN_PASSWORD environment variables.")
 		return
